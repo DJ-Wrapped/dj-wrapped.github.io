@@ -146,7 +146,7 @@ ol.rank li::before{counter-increment:r;content:counter(r);font:900 26px "Big Sho
   <div>
    <div class="kick">For rekordbox 6 and 7</div>
    <h1>DJ Wrapped</h1>
-   <p class="by">by <a href="https://www.instagram.com/mariuslouisofficial/" rel="noopener noreferrer">@mariuslouisofficial</a></p>
+   <p class="by">by <a href="https://www.instagram.com/mariuslouisofficial/" rel="noopener noreferrer">@mariuslouisofficial</a> - hosted by <a href="https://instagram.com/djnyril/" rel="noopener noreferrer">@djnyril</a></p>
    <p class="lead">Your year behind the decks: top tracks, artists, tempo, keys, busiest months and your DJ profile, made from your rekordbox histories.</p>
    <div class="fig deco" id="deco" aria-hidden="true"></div>
   </div>
@@ -203,7 +203,7 @@ ol.rank li::before{counter-increment:r;content:counter(r);font:900 26px "Big Sho
  <div class="in">
   <div class="kick" id="kick"></div>
   <h1 id="h1"></h1>
-  <p class="by">by <a href="https://www.instagram.com/mariuslouisofficial/" rel="noopener noreferrer">@mariuslouisofficial</a></p>
+  <p class="by">by <a href="https://www.instagram.com/mariuslouisofficial/" rel="noopener noreferrer">@mariuslouisofficial</a> - hosted by <a href="https://instagram.com/djnyril/" rel="noopener noreferrer">@djnyril</a></p>
   <div class="fig hero-fig" id="wave" role="img" aria-label="Every history of the year as a bar: height is the number of tracks, colour is the tempo"></div>
   <p style="margin-top:12px;font-size:14px;opacity:.85">Your year as a waveform: every bar is one history, as tall as its track count, coloured by its average BPM (blue = slower, orange = faster).</p>
   <div class="stats" id="hero"></div>
@@ -740,7 +740,7 @@ async function drawCard(D,H){
  c.textBaseline='alphabetic';c.fillStyle='#fff';
  let y=P+34+top;
  c.font=`800 34px ${SANS}`;c.fillText('DJ Wrapped',P,y);
- c.save();c.globalAlpha=.75;c.font=`500 20px ${SANS}`;c.fillText('by @mariuslouisofficial',P,y+28);c.restore();
+ c.save();c.globalAlpha=.75;c.font=`500 20px ${SANS}`;c.fillText('by @mariuslouisofficial - hosted by @nyril',P,y+28);c.restore();
  if(D.dj){c.font=`600 30px ${SANS}`;c.textAlign='right';c.fillText(fitText(c,D.dj,W/2-P),W-P,y);c.textAlign='left'}
  y+=story?280:210;
  c.font=`900 ${story?300:230}px ${BIG}`;c.fillText(D.year,P-6,y+(story?0:12));
