@@ -767,7 +767,7 @@ async function drawCard(D,H){
  let ps=story?104:92;c.font=`900 ${ps}px ${BIG}`;while(c.measureText(D.persona[0]).width>W-2*P&&ps>50){ps-=4;c.font=`900 ${ps}px ${BIG}`}
  c.fillStyle='#c8f53a';c.fillText(D.persona[0],P-2,y+ps*.95);
  // footer
- c.fillStyle='#fff';c.globalAlpha=.7;c.font=`600 22px ${SANS}`;const fy=story?H-230:H-P+8;c.fillText(`#1 track: ${fitText(c,D.top_tracks[0].T,620)}`,P,fy);c.textAlign='right';c.fillText('made with DJ Wrapped',W-P,fy);c.textAlign='left';c.globalAlpha=1;
+ c.fillStyle='#fff';c.globalAlpha=.7;c.font=`600 22px ${SANS}`;const fy=story?H-230:H-P+8;c.fillText(`#1 track: ${fitText(c,D.top_tracks[0].T,620)}`,P,fy);c.textAlign='right';c.fillText('dj-wrapped.github.io',W-P,fy);c.textAlign='left';c.globalAlpha=1;
  return new Promise(r=>cv.toBlob(b=>r(b),'image/png'));
 }
 let CARD_URL=null;
